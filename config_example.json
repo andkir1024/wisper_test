@@ -1,0 +1,10 @@
+{
+  "last_model": "base",
+  "language": "ru",
+  "device": "auto",
+  "chunk_size": 3,
+  "save_transcriptions": false,
+  "output_dir": "transcriptions",
+  "models_path": "./models",
+  "theme": "default"
+}
